@@ -42,6 +42,8 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.pobios.app
         PRODUCT_NAME: PoB
         INFOPLIST_FILE: PoB/Info.plist
+        # The home-screen icon: PoB/Assets.xcassets/AppIcon (1 cyan, 2 amber).
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         # iPad only. A desktop-class tool that does not belong on a phone.
         TARGETED_DEVICE_FAMILY: "2"
         CODE_SIGN_STYLE: Automatic
