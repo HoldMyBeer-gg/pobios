@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <PathOfBuilding>
 	<Build ascendClassName="Occultist" bandit="Eramir" characterLevelAutoMode="false" className="Witch" level="100" mainSocketGroup="9" pantheonMajorGod="Lunaris" pantheonMinorGod="Abberath" targetVersion="3_0" viewMode="TREE">
-		<PlayerStat stat="AverageHit" value="289063.53"/>
-		<PlayerStat stat="AverageBurstDamage" value="867190.59"/>
-		<PlayerStat stat="Speed" value="7.6925714285714"/>
+		<PlayerStat stat="AverageHit" value="284560.416"/>
+		<PlayerStat stat="AverageBurstDamage" value="853681.248"/>
+		<PlayerStat stat="Speed" value="7.5411428571429"/>
 		<PlayerStat stat="PreEffectiveCritChance" value="14.4"/>
 		<PlayerStat stat="CritChance" value="14.4"/>
 		<PlayerStat stat="CritMultiplier" value="1"/>
 		<PlayerStat stat="HitChance" value="100"/>
-		<PlayerStat stat="TotalDPS" value="2223641.85192"/>
+		<PlayerStat stat="TotalDPS" value="2145910.748544"/>
 		<PlayerStat stat="TotalDot" value="0"/>
-		<PlayerStat stat="WithBleedDPS" value="2223641.85192"/>
-		<PlayerStat stat="WithIgniteDPS" value="2223641.85192"/>
-		<PlayerStat stat="PoisonDPS" value="348115.27464"/>
-		<PlayerStat stat="PoisonDamage" value="1764419.8851616"/>
-		<PlayerStat stat="WithPoisonDPS" value="22311572.326885"/>
-		<PlayerStat stat="TotalDotDPS" value="20087930.474965"/>
+		<PlayerStat stat="WithBleedDPS" value="2145910.748544"/>
+		<PlayerStat stat="WithIgniteDPS" value="2145910.748544"/>
+		<PlayerStat stat="PoisonDPS" value="342306.25758"/>
+		<PlayerStat stat="PoisonDamage" value="1734976.9219808"/>
+		<PlayerStat stat="WithPoisonDPS" value="21509799.805849"/>
+		<PlayerStat stat="TotalDotDPS" value="19363889.057305"/>
 		<PlayerStat stat="CullingDPS" value="0"/>
 		<PlayerStat stat="ReservationDPS" value="0"/>
-		<PlayerStat stat="CombinedDPS" value="22311572.326885"/>
+		<PlayerStat stat="CombinedDPS" value="21509799.805849"/>
 		<PlayerStat stat="ManaCost" value="57"/>
 		<PlayerStat stat="ManaPercentCost" value="0"/>
-		<PlayerStat stat="ManaPerSecondCost" value="146.15885714286"/>
+		<PlayerStat stat="ManaPerSecondCost" value="143.28171428571"/>
 		<PlayerStat stat="ManaPercentPerSecondCost" value="0"/>
 		<PlayerStat stat="LifeCost" value="0"/>
 		<PlayerStat stat="LifePercentCost" value="0"/>
@@ -39,11 +39,11 @@
 		<PlayerStat stat="Int" value="276"/>
 		<PlayerStat stat="ReqInt" value="263"/>
 		<PlayerStat stat="Devotion" value="0"/>
-		<PlayerStat stat="TotalEHP" value="226852.12751647"/>
-		<PlayerStat stat="PhysicalMaximumHitTaken" value="19795"/>
-		<PlayerStat stat="LightningMaximumHitTaken" value="62615"/>
-		<PlayerStat stat="FireMaximumHitTaken" value="62615"/>
-		<PlayerStat stat="ColdMaximumHitTaken" value="62615"/>
+		<PlayerStat stat="TotalEHP" value="220991.33622504"/>
+		<PlayerStat stat="PhysicalMaximumHitTaken" value="19380"/>
+		<PlayerStat stat="LightningMaximumHitTaken" value="61383"/>
+		<PlayerStat stat="FireMaximumHitTaken" value="61383"/>
+		<PlayerStat stat="ColdMaximumHitTaken" value="61383"/>
 		<PlayerStat stat="ChaosMaximumHitTaken" value="inf"/>
 		<PlayerStat stat="Life" value="1"/>
 		<PlayerStat stat="Spec:LifeInc" value="0"/>
@@ -58,20 +58,20 @@
 		<PlayerStat stat="ManaUnreservedPercent" value="15.903801396431"/>
 		<PlayerStat stat="ManaRegenRecovery" value="180"/>
 		<PlayerStat stat="ManaLeechGainRate" value="0"/>
-		<PlayerStat stat="EnergyShield" value="14690"/>
-		<PlayerStat stat="EnergyShieldRecoveryCap" value="14690"/>
+		<PlayerStat stat="EnergyShield" value="14401"/>
+		<PlayerStat stat="EnergyShieldRecoveryCap" value="14401"/>
 		<PlayerStat stat="Spec:EnergyShieldInc" value="252"/>
-		<PlayerStat stat="EnergyShieldRegenRecovery" value="441.8"/>
-		<PlayerStat stat="EnergyShieldLeechGainRate" value="1469"/>
+		<PlayerStat stat="EnergyShieldRegenRecovery" value="441.5"/>
+		<PlayerStat stat="EnergyShieldLeechGainRate" value="1440.1"/>
 		<PlayerStat stat="Ward" value="0"/>
 		<PlayerStat stat="RageRegenRecovery" value="0"/>
-		<PlayerStat stat="Evasion" value="34"/>
+		<PlayerStat stat="Evasion" value="32"/>
 		<PlayerStat stat="Spec:EvasionInc" value="0"/>
 		<PlayerStat stat="MeleeEvadeChance" value="0"/>
 		<PlayerStat stat="ProjectileEvadeChance" value="0"/>
-		<PlayerStat stat="Armour" value="2940"/>
+		<PlayerStat stat="Armour" value="2775"/>
 		<PlayerStat stat="Spec:ArmourInc" value="0"/>
-		<PlayerStat stat="PhysicalDamageReduction" value="30"/>
+		<PlayerStat stat="PhysicalDamageReduction" value="29"/>
 		<PlayerStat stat="EffectiveBlockChance" value="74"/>
 		<PlayerStat stat="EffectiveSpellBlockChance" value="78"/>
 		<PlayerStat stat="AttackDodgeChance" value="0"/>

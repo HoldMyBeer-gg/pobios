@@ -1,7 +1,7 @@
 //! The values the UI shows must be the values PoB computed.
 //!
 //! `dps.rs` proves the engine matches PoB. This proves the display layer does
-//! not distort them on the way to the screen — a formatting bug would show a
+//! not distort them on the way to the screen: a formatting bug would show a
 //! wrong number just as effectively as a calculation bug.
 
 use pob_engine::stats::{Format, GROUPS};
@@ -83,7 +83,14 @@ fn chaos_inoculation_life_of_one_is_reported_as_is() {
     engine.load_build_xml(xml).expect("load build");
 
     assert_eq!(engine.stat("Life").unwrap(), Some(1.0));
-    assert_eq!(engine.stat("EnergyShield").unwrap(), Some(14690.0));
+    // The pool PoB itself recorded in the fixture, so league data changes to
+    // the uniques move the fixture and the expectation together.
+    let recorded: f64 = {
+        let needle = r#"<PlayerStat stat="EnergyShield" value=""#;
+        let rest = &xml[xml.find(needle).unwrap() + needle.len()..];
+        rest[..rest.find('"').unwrap()].parse().unwrap()
+    };
+    assert_eq!(engine.stat("EnergyShield").unwrap(), Some(recorded));
 }
 
 #[test]
@@ -340,7 +347,7 @@ fn writing_a_config_option_changes_the_calculated_dps() {
 
     // Capture what the option held before we touch it. PoB writes list
     // defaults into `input` at load, so the starting value is not necessarily
-    // "unset" — for enemyIsBoss it is "Pinnacle", from defaultIndex = 3.
+    // "unset": for enemyIsBoss it is "Pinnacle", from defaultIndex = 3.
     let original = engine
         .config_options()
         .unwrap()
@@ -558,7 +565,7 @@ fn a_build_survives_an_export_import_round_trip() {
 ///
 /// The Occultist has poison and Chaos Inoculation; this one has neither.
 /// Keeping both is what catches display rules that only look right on the
-/// build they were written against — the "Poison DPS" mislabelling survived
+/// build they were written against; the "Poison DPS" mislabelling survived
 /// because the Occultist made a large poison number look plausible.
 const WINTER_ORB: &str = include_str!("fixtures/winter-orb-85.xml");
 /// The owner's goal build. Used where a test needs a real wardrobe: the level
@@ -730,7 +737,7 @@ fn node_positions_are_not_reimplemented_geometry() {
     // The failure mode this guards against: computing node positions from
     // group + orbit + angle rather than reading PoB's results. Orbits of 16
     // and 40 nodes use irregular angle tables, so an even-division
-    // implementation lands *close* to correct — drifting worst on the big
+    // implementation lands *close* to correct, drifting worst on the big
     // wheels — and looks plausible while being wrong.
     //
     // Reading PoB's own x/y makes that impossible. This asserts the
